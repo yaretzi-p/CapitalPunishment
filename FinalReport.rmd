@@ -26,7 +26,7 @@ The data used in this project comes from the 2016 General Social Survey (GSS), w
 
 This project uses categorical versus categorical variable analysis because both race and attitudes toward capital punishment are categorical variables. The dataset was modified by selecting the two variables of interest and removing observations with missing values.
 
-A proportional bar graph will be used to visually compare attitudes toward capital punishment among racial groups. A contingency table and relative frequencies will be used to numerically describe the relationship between the two variables. A chi-square test of independence will be conducted to determine whether a statistically significant association exists between race and attitudes toward capital punishment. If a significant association is found, further comparisons will be conducted to determine which racial groups differ.
+A proportional bar graph will be used to visually compare attitudes toward capital punishment among racial groups. A contingency table and relative frequencies will be used to numerically describe the relationship between the two variables. A chi-square test of independence will be conducted to determine whether a statistically significant association exists between race and attitudes toward capital punishment. If a significant association is found, further comparisons will be conducted to determine which racial groups differ. After removing observations with missing values, the final data set consisted of 2,695 respondents. Pairwise comparisons with the Bonferroni adjustment and Fisher's exact tests were conducted to determine which racial groups differed significantly.
 
 # Results
 
@@ -47,12 +47,6 @@ ggplot(mydata, aes(x=race, fill=cappun)) +
 
 The proportional bar graph demonstrates that attitudes toward capital punishment differ among racial groups. White respondents have the highest proportion of support for capital punishment, while Black respondents have the highest proportion of opposition. Respondents categorized as other fall between the two groups. If race and attitudes toward capital punishment were independent, we would expect the proportions to be relatively similar across all three groups. However, the differences observed in the graph suggest a possible association between the two variables.
 
-## Now with The Most data (fewer variables gives more data points)
-
-
-
-
-
 ### Numerical Descriptive Results
 
 <!--Numerical results go here. Use the numerical results to describe the patterns if any that exist in the data as focused toward the research question!-->
@@ -63,10 +57,6 @@ table1
 round(prop.table(table1, margin=1)*100, 2)
 ```
 The numerical results show that 65.10% of White respondents favor capital punishment, compared to 42.63% of Black respondents and 55.20% of respondents categorized as other. There is a difference of 22.47 percentage points in support between White and Black respondents. These numerical results reinforce the patterns observed in the proportional bar graph and suggest that attitudes toward capital punishment may not be independent of race.
-
-## Now with More data
-
-
 
 ## Inferential Results
 
@@ -99,9 +89,6 @@ fisherXY(mydata$cappun, mydata$race,
 ```
 
 Fisher's exact tests further support the results of the chi-square test and pairwise comparisons. All three comparisons produced p-values below 0.05. The odds of favoring capital punishment among White respondents are approximately 2.51 times those among Black respondents and 1.51 times those among respondents categorized as other. Additionally, Black respondents have lower odds of favoring capital punishment than respondents categorized as other. These findings demonstrate statistically significant differences in attitudes toward capital punishment among all three racial groups.
-
-## More data version
-
 
 # Discussion and Conclusion
 
