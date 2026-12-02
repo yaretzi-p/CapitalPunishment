@@ -1,5 +1,5 @@
 ---
-title: "GSS challange More Data"
+title: "Capital Punishment and Race"
 author: "Yaretzi Padilla"
 date: "Fall 2026"
 output: html_document
@@ -106,3 +106,7 @@ Fisher's exact tests further support the results of the chi-square test and pair
 # Discussion and Conclusion
 
 <!--Discussion and conclusion here.  If you found a relationship be sure to consider whether the relationship occurs because one of the variavbles causes the other, or whether they perhasps are related for some other reason.  Watch the chapter 6 videos from the GeorgeTown videos collection.!-->
+
+The purpose of this study was to determine whether attitudes toward capital punishment are independent of race. Based on the graphical, numerical, and inferential results, we reject the null hypothesis and conclude that there is a statistically significant association between race and attitudes toward capital punishment. White respondents demonstrated the highest proportion of support, followed by respondents categorized as other and Black respondents.
+
+However, these findings do not establish a causal relationship between race and attitudes toward capital punishment. Other factors, such as political affiliation, socioeconomic status, education, and personal experiences with the criminal justice system, may influence an individual's perspective. Further research incorporating these variables could provide a more comprehensive understanding of why attitudes toward capital punishment differ among racial groups.
