@@ -1,16 +1,9 @@
 ---
 title: "GSS challange More Data"
-author: "Put your name here!"
-date: "put the date here"
+author: "Yaretzi Padilla"
+date: "Fall 2026"
 output: html_document
 ---
-
-
-
-
-
-
-
 ```{r include=FALSE,echo=FALSE}
 source(file="fisherXY.R")
 require(tidyverse)
