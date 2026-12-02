@@ -18,10 +18,9 @@ mydata <- na.omit(mydata)
 
 # Introduction
 
-<!--In this section you explain what you are trying to show.  Where did the data come from?  What is the research or other question you are trying to answer?.  If you skimp in this section expect to be marked down in your grade. Paint a picture of the project a couple of paragraphs is expected!-->
+Capital punishment is a controversial issue in the United States that raises questions about justice, morality, and equality within the criminal justice system. Individuals may have different attitudes toward capital punishment based on their personal beliefs, social experiences, and demographic backgrounds. This project examines whether attitudes toward capital punishment differ among racial groups.
 
-Is attitude toward capitol punishment (cappun) independent of race (race)?
-If not, then whose view differs from whom??
+The data used in this project comes from the 2016 General Social Survey (GSS), which collects information about the attitudes, behaviors, and characteristics of individuals in the United States. The two categorical variables examined are race (`race`) and attitudes toward capital punishment (`cappun`). The purpose of this analysis is to determine whether attitudes toward capital punishment are independent of race. If a statistically significant relationship exists, further analysis will be conducted to determine which racial groups differ in their attitudes toward capital punishment.
 
 # Methods
 
