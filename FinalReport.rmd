@@ -24,7 +24,9 @@ The data used in this project comes from the 2016 General Social Survey (GSS), w
 
 # Methods
 
-<!--Decide on your methods:  use "variable analysis" or other appropriate descriptors.  Make sure to choose at least one graphical method and at least one numerical method. Discuss what data manipulations may be needed for example subsetting or other binning procedures and what sort of graphical displays and inferential tools will be used!-->
+This project uses categorical versus categorical variable analysis because both race and attitudes toward capital punishment are categorical variables. The dataset was modified by selecting the two variables of interest and removing observations with missing values.
+
+A proportional bar graph will be used to visually compare attitudes toward capital punishment among racial groups. A contingency table and relative frequencies will be used to numerically describe the relationship between the two variables. A chi-square test of independence will be conducted to determine whether a statistically significant association exists between race and attitudes toward capital punishment. If a significant association is found, further comparisons will be conducted to determine which racial groups differ.
 
 # Results
 
