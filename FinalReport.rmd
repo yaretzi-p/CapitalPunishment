@@ -36,9 +36,16 @@ A proportional bar graph will be used to visually compare attitudes toward capit
 
 ### Graphical Descriptive Results
 
-<!--Graphical results here.  Make sure to show your code.  Provide appropriate labels for axes, giving units if possible, and provide a good title for the graph, too.  Use the graphical results to describe the patterns if any that exist in the data as focused toward the research question. Bottom line is to explain the features of the graph that are relevant to conforming or departing to what is expected by your null hypothesis !-->
+```{r}
+ggplot(mydata, aes(x=race, fill=cappun)) +
+  geom_bar(position="fill") +
+  labs(title="Attitudes Toward Capital Punishment by Race",
+       x="Race",
+       y="Proportion",
+       fill="Attitude")
+```
 
-
+The proportional bar graph demonstrates that attitudes toward capital punishment differ among racial groups. White respondents have the highest proportion of support for capital punishment, while Black respondents have the highest proportion of opposition. Respondents categorized as other fall between the two groups. If race and attitudes toward capital punishment were independent, we would expect the proportions to be relatively similar across all three groups. However, the differences observed in the graph suggest a possible association between the two variables.
 
 ## Now with The Most data (fewer variables gives more data points)
 
