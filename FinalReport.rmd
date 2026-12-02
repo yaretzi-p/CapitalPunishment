@@ -72,8 +72,33 @@ The numerical results show that 65.10% of White respondents favor capital punish
 
 <!--State hypothesis clearly.  Make sure your discussion of the inferential test covers all the aspects that the test output produces, such as test statistic, p-value etc.  Make a decision about the null hypothesis, explain the assumptions on which the selected test/procedure was based, and why the chosen procedure satisfys the assumptions and is appropriate to answer the research question!-->
 
-`
+**Null Hypothesis (H0):** Race and attitudes toward capital punishment are independent.
 
+**Alternative Hypothesis (Ha):** Race and attitudes toward capital punishment are not independent.
+
+A chi-square test of independence will be conducted using a significance level of 0.05.
+
+```{r}
+chisq.test(table1)
+chisq.test(table1)$expected
+```
+The chi-square test of independence produced a test statistic of 80.4 with 2 degrees of freedom and a p-value less than 2.2e-16. Since the p-value is less than the significance level of 0.05, we reject the null hypothesis. There is sufficient statistical evidence to conclude that race and attitudes toward capital punishment are associated.
+
+The expected frequency assumption is satisfied because all expected cell counts are greater than five. Both variables are categorical, and assuming the observations are independent, the chi-square test of independence is an appropriate statistical method for this analysis.
+
+```{r}
+pairwise.prop.test(table1[, "favor"],
+                   rowSums(table1),
+                   p.adjust.method="bonferroni")
+```
+The pairwise comparisons were conducted using the Bonferroni adjustment to determine which racial groups differ significantly in their attitudes toward capital punishment. All three comparisons produced p-values below the significance level of 0.05. Therefore, there is a statistically significant difference between White and Black respondents, White respondents and respondents categorized as other, and Black respondents and respondents categorized as other. White respondents demonstrate the highest proportion of support for capital punishment, while Black respondents demonstrate the lowest.
+
+```{r}
+fisherXY(mydata$cappun, mydata$race,
+         confL=0.95, printAll=TRUE)
+```
+
+Fisher's exact tests further support the results of the chi-square test and pairwise comparisons. All three comparisons produced p-values below 0.05. The odds of favoring capital punishment among White respondents are approximately 2.51 times those among Black respondents and 1.51 times those among respondents categorized as other. Additionally, Black respondents have lower odds of favoring capital punishment than respondents categorized as other. These findings demonstrate statistically significant differences in attitudes toward capital punishment among all three racial groups.
 
 ## More data version
 
