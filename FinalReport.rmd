@@ -51,12 +51,18 @@ The proportional bar graph demonstrates that attitudes toward capital punishment
 
 
 
+
+
 ### Numerical Descriptive Results
 
 <!--Numerical results go here. Use the numerical results to describe the patterns if any that exist in the data as focused toward the research question!-->
 
-
-
+```{r}
+table1 <- table(mydata$race, mydata$cappun)
+table1
+round(prop.table(table1, margin=1)*100, 2)
+```
+The numerical results show that 65.10% of White respondents favor capital punishment, compared to 42.63% of Black respondents and 55.20% of respondents categorized as other. There is a difference of 22.47 percentage points in support between White and Black respondents. These numerical results reinforce the patterns observed in the proportional bar graph and suggest that attitudes toward capital punishment may not be independent of race.
 
 ## Now with More data
 
